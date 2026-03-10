@@ -1,0 +1,40 @@
+{
+    "name": "psc-acme/tracker-inventory",
+    "description": "Package tracker-inventory for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\TrackerInventory\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "symfony/finder": "^7.0",
+        "symfony/validator": "^7.0",
+        "predis/predis": "^2.0",
+        "league/flysystem": "^3.0",
+        "monolog/monolog": "^3.2.0",
+        "nesbot/carbon": "^2.72"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
